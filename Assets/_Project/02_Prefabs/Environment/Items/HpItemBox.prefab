@@ -284,6 +284,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: b6e267ac3e67fbd408acd09a2eec719a, type: 3}
   - {fileID: 21300000, guid: eae7e06415adf094d940cba787e5a975, type: 3}
   - {fileID: 21300000, guid: a8e1d95ca92e3e24ab8d05ce17d6156d, type: 3}
+  - {fileID: 21300000, guid: e261c57ece95fc84b9e1c5f4ada3f78c, type: 3}
   fps: 8
   item: {fileID: 4657054028615947713}
   healAmount: 1
